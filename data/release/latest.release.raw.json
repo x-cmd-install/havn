@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/mrjackwills/havn/releases/401868287",
-  "assets_url": "https://api.github.com/repos/mrjackwills/havn/releases/401868287/assets",
-  "upload_url": "https://uploads.github.com/repos/mrjackwills/havn/releases/401868287/assets{?name,label}",
-  "html_url": "https://github.com/mrjackwills/havn/releases/tag/v0.3.10",
-  "id": 401868287,
+  "url": "https://api.github.com/repos/mrjackwills/havn/releases/470439752",
+  "assets_url": "https://api.github.com/repos/mrjackwills/havn/releases/470439752/assets",
+  "upload_url": "https://uploads.github.com/repos/mrjackwills/havn/releases/470439752/assets{?name,label}",
+  "html_url": "https://github.com/mrjackwills/havn/releases/tag/v0.3.11",
+  "id": 470439752,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJkwCcs4X9AX_",
-  "tag_name": "v0.3.10",
+  "node_id": "RE_kwDOJkwCcs4cCldI",
+  "tag_name": "v0.3.11",
   "target_commitish": "main",
-  "name": "v0.3.10",
+  "name": "v0.3.11",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-10-02T14:00:47Z",
-  "updated_at": "2026-10-02T14:03:08Z",
-  "published_at": "2026-10-02T14:03:05Z",
+  "created_at": "2026-12-05T15:38:45Z",
+  "updated_at": "2026-12-05T15:40:46Z",
+  "published_at": "2026-12-05T15:40:42Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/605735977",
-      "id": 605735977,
-      "node_id": "RA_kwDOJkwCcs4kGswp",
+      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/837218539",
+      "id": 837218539,
+      "node_id": "RA_kwDOJkwCcs4x5vDr",
       "name": "havn_linux_aarch64.tar.gz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 458623,
-      "digest": "sha256:05957ebfac6c7736b833751232dae4767e2a884514dbc45846fb636e4cb5b971",
-      "download_count": 19,
-      "created_at": "2026-10-02T14:03:08Z",
-      "updated_at": "2026-10-02T14:03:08Z",
-      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.10/havn_linux_aarch64.tar.gz"
+      "size": 461418,
+      "digest": "sha256:fdbe3ec8f05365def7fa4f0bd33358df56a699b9feac8a935ab2f06f5e6809d3",
+      "download_count": 3,
+      "created_at": "2026-12-05T15:40:45Z",
+      "updated_at": "2026-12-05T15:40:46Z",
+      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_linux_aarch64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/605735956",
-      "id": 605735956,
-      "node_id": "RA_kwDOJkwCcs4kGswU",
+      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/837218502",
+      "id": 837218502,
+      "node_id": "RA_kwDOJkwCcs4x5vDG",
       "name": "havn_linux_armv6.tar.gz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 452919,
-      "digest": "sha256:fc7d2a2533675e493a52bc0d3de3b853feaa5c68139809f9bc6065b96355d577",
-      "download_count": 5,
-      "created_at": "2026-10-02T14:03:07Z",
-      "updated_at": "2026-10-02T14:03:08Z",
-      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.10/havn_linux_armv6.tar.gz"
+      "size": 455092,
+      "digest": "sha256:0677fdb8593ab994e333aa7e722ed20118c28df4cb19fee6b19f8ea63935f324",
+      "download_count": 1,
+      "created_at": "2026-12-05T15:40:45Z",
+      "updated_at": "2026-12-05T15:40:45Z",
+      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_linux_armv6.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/605735930",
-      "id": 605735930,
-      "node_id": "RA_kwDOJkwCcs4kGsv6",
+      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/837218455",
+      "id": 837218455,
+      "node_id": "RA_kwDOJkwCcs4x5vCX",
       "name": "havn_linux_x86_64.tar.gz",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 472663,
-      "digest": "sha256:3e1c3a8123dbac224e8b100fe2d9b09ef70868ce935a7efc3eeb95ce2f501a64",
-      "download_count": 147,
-      "created_at": "2026-10-02T14:03:07Z",
-      "updated_at": "2026-10-02T14:03:07Z",
-      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.10/havn_linux_x86_64.tar.gz"
+      "size": 475245,
+      "digest": "sha256:3186c5e24f7cb22364062793cac07d2c2709cae8cf5086c814a7997caeef900c",
+      "download_count": 8,
+      "created_at": "2026-12-05T15:40:44Z",
+      "updated_at": "2026-12-05T15:40:45Z",
+      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_linux_x86_64.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/605735898",
-      "id": 605735898,
-      "node_id": "RA_kwDOJkwCcs4kGsva",
+      "url": "https://api.github.com/repos/mrjackwills/havn/releases/assets/837218384",
+      "id": 837218384,
+      "node_id": "RA_kwDOJkwCcs4x5vBQ",
       "name": "havn_windows_x86_64.zip",
       "label": "",
       "uploader": {
@@ -173,15 +173,15 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 366713,
-      "digest": "sha256:782c657d4ebe8461d7eeadc359205101dab058271ab1050df4e7c9c1013af2fe",
-      "download_count": 33,
-      "created_at": "2026-10-02T14:03:06Z",
-      "updated_at": "2026-10-02T14:03:06Z",
-      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.10/havn_windows_x86_64.zip"
+      "size": 370959,
+      "digest": "sha256:6f6d2a4f95d8fde233c7345edd884365d5e0da6760ced1d1e6535d54df7ec7cd",
+      "download_count": 5,
+      "created_at": "2026-12-05T15:40:43Z",
+      "updated_at": "2026-12-05T15:40:44Z",
+      "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_windows_x86_64.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/mrjackwills/havn/tarball/v0.3.10",
-  "zipball_url": "https://api.github.com/repos/mrjackwills/havn/zipball/v0.3.10",
-  "body": "### 2026-10-02\n\n### Chores\r\n+ dependencies updated, [a8b3659a525e314d265275cc7ac7e68c3ea580c0]\r\n+ Rust version bump, [c67525f9a72d836c460d2ec442fe45027bc8b16b]\r\n\r\n### Fixes\r\n+ set minimum port number to 1, [be9591b30f7154dc92f4b24a48018f05f968e12c]\r\n\r\n\nsee <a href='https://github.com/mrjackwills/havn/blob/main/CHANGELOG.md'>CHANGELOG.md</a> for more details\n"
+  "tarball_url": "https://api.github.com/repos/mrjackwills/havn/tarball/v0.3.11",
+  "zipball_url": "https://api.github.com/repos/mrjackwills/havn/zipball/v0.3.11",
+  "body": "### 2026-12-05\n\n### Chores\r\n+ .devcontainer updated, [31727c9ae1926a2e2c7b303cce234b659f1b4c21]\r\n+ Rust version updated, [6a165be33277c2faccabb43bcf8602293774ce89], [1bf6f4da16ecaecfa159a9139e5919e0135f4f38]\r\n+ dependencies updated, [8abfd05bbf418454d9030aa237772754a649f2a3]\r\n\r\n\nsee <a href='https://github.com/mrjackwills/havn/blob/main/CHANGELOG.md'>CHANGELOG.md</a> for more details\n"
 }
