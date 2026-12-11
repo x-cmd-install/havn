@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 475245,
       "digest": "sha256:3186c5e24f7cb22364062793cac07d2c2709cae8cf5086c814a7997caeef900c",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-05T15:40:44Z",
       "updated_at": "2026-12-05T15:40:45Z",
       "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.11/havn_linux_x86_64.tar.gz"
