@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 460948,
       "digest": "sha256:7c16e280d4cf96d1b2d06206d74364bd0a9a0e201db91e930839a5c214398506",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-14T14:53:05Z",
       "updated_at": "2026-12-14T14:53:05Z",
       "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.12/havn_linux_aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 454837,
       "digest": "sha256:1442a23406fce5ab7767713637d6b6c6b1c0d9f4530ccb751163df2364a5f9e5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-14T14:53:04Z",
       "updated_at": "2026-12-14T14:53:04Z",
       "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.12/havn_linux_armv6.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 472392,
       "digest": "sha256:1ff35ad1f433cd5de470faea5a4dc58549f02959863b166856180bb4459a15fd",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-12-14T14:53:03Z",
       "updated_at": "2026-12-14T14:53:03Z",
       "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.12/havn_linux_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 370838,
       "digest": "sha256:684925dae914ff0e24c1510aa89d161c85cfe25a0416f9d1c50db1c0f20ab85e",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-14T14:53:02Z",
       "updated_at": "2026-12-14T14:53:02Z",
       "browser_download_url": "https://github.com/mrjackwills/havn/releases/download/v0.3.12/havn_windows_x86_64.zip"
