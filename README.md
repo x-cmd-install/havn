@@ -47,12 +47,12 @@ Total: **1,650** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 0 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-29 | 2 | 0 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-29 | 3 | 0 | 0 | 0 | 0 | 14 |
-| last180d | 2026-07-01 | 5 | 0 | 0 | 0 | 0 | 37 |
-| 360d | 2026-01-02 | 9 | 0 | 0 | 1 | 0 | 56 |
-| last720d | 2025-01-07 | 16 | 0 | 0 | 1 | 1 | 151 |
+| 30d | 2026-11-29 | 2 | 0 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 14 |
+| 90d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 14 |
+| last180d | 2026-07-02 | 5 | 0 | 0 | 0 | 0 | 37 |
+| 360d | 2026-01-03 | 9 | 0 | 0 | 1 | 0 | 56 |
+| last720d | 2025-01-08 | 16 | 0 | 0 | 1 | 1 | 151 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for havn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:23:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:01:27Z._
